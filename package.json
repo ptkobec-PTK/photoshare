@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "engines": { "node": ">=18" },
-  "scripts": { "start": "node server.js", "auth": "node get-token.js" },
+  "scripts": { "start": "node --max-old-space-size=300 server.js", "auth": "node get-token.js" },
   "dependencies": {
     "archiver": "^7.0.1",
     "dotenv": "^16.4.5",
